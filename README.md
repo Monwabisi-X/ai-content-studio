@@ -1,6 +1,6 @@
 # AI Content Studio
 
-![App Banner](assets/screenshots/home_page.png)
+![logo](assets/screenshots/logo.png)
 
 ## Overview
 

@@ -69,31 +69,31 @@ The project integrates external AI APIs for text and image generation.
 
 ## Home Page
 
-![Home Page](../assets/screenshots/home_page.png)
+![Home Page](../assets/screenshots/home_page.jpg)
 
 ---
 
 ## Blog Generator Example
 
-![Blog Generator](../assets/screenshots/blog_generator.png)
+![Blog Generator](../assets/screenshots/blog_generator.jpg)
 
 ---
 
 ## Social Media Generator Example
 
-![Social Media Generator](../assets/screenshots/social_media_generator.png)
+![Social Media Generator](../assets/screenshots/social_media_generator.jpg)
 
 ---
 
 ## Prompt Optimizer Example
 
-![Prompt Optimizer](../assets/screenshots/prompt_optimizer.png)
+![Prompt Optimizer](../assets/screenshots/prompt_optimizer.jpg)
 
 ---
 
 ## AI Image Generator Example
 
-![AI Image Generator](../assets/screenshots/ai_image_generator.png)
+![AI Image Generator](../assets/screenshots/image_generator.jpg)
 
 ---
 
